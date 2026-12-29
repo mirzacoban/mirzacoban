@@ -8,7 +8,7 @@ I'm a gameplay programmer from Istanbul. I work mostly in Unity and C#, and I gr
 
 **[KosKos](https://github.com/mirzacoban/KosKos-Game)** is a 2.5D auto-running platformer prototype. I wrote most of the player abilities, the enemies and the menus, and I built its level editor.
 
-**[I'm Not a Murderer](https://github.com/VonZy57/Katil-Oyunu)** is a story-driven first-person adventure and my graduation project. There is [a demo on itch.io](https://vonzy.itch.io/im-not-a-murderer).
+**[Ben Katil Değilim (I'm Not a Murderer)](https://github.com/VonZy57/Katil-Oyunu)** is a story-driven first-person adventure and my graduation project. There is [a demo on itch.io](https://vonzy.itch.io/im-not-a-murderer).
 
 ## Tools
 
